@@ -1,0 +1,12 @@
+0 ~
+0 Name: s\ef09086bars.dat
+0 Author: Daniel A. Nagy [nagydani]
+0 !LDRAW_ORG Unofficial_Subpart
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\ef09086bar.dat
+1 16 0 0 0 1 0 0 0 1 0 0 0 -1 s\ef09086bar.dat
+0 BFC INVERTNEXT
+1 16 -20 -0.5 0 0 1 0 0 0 0.5 9.5 0 0 box3u8p.dat

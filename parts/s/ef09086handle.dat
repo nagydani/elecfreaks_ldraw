@@ -1,0 +1,26 @@
+0 ~Geekservo handle
+0 Name: s\ef09086handle.dat
+0 Author: Daniel A. Nagy [nagydani]
+0 !LDRAW_ORG Unofficial_Subpart
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+1 16 0 0 0 0 1 0 -1 0 0 0 0 1 connhol3.dat
+1 16 0 -10 0 1 0 0 0 1 0 0 0 1 stud2.dat
+1 16 -10 0 0 0 1 0 9 0 0 0 0 9 4-4ndis.dat
+0 BFC INVERTNEXT
+1 16 0 12 0 -6 0 0 0 -5 0 0 0 6 box5.dat
+1 16 -1 10.5 10 0 0 9 -1.5 0 0 0 -20 0 box3u7a.dat
+1 16 -1 0 -9 0 0 9 -9 0 0 0 -1 0 box3u10p.dat
+1 16 -1 -9 0 9 0 0 0 -1 0 0 0 -10 box4-7a.dat
+4 16 -10 -9 10 -10 9 10 -10 9 9 -10 -9 9
+1 16 8 0 0 0 -1 0 6 0 0 0 0 -6 4-4ndis.dat
+4 16 8 9  10 8 -9 10 8 -9 6 8 9 6
+4 16 8 9  -6 8 -9 -6 8 -9 -9 8 9 -9
+4 16 8 9 -6 8 9 6 8 6 6 8 6 -6
+4 16 8 -6 -6 8 -6 6 8 -9 6 8 -9 -6
+4 16 6 12 -6 6 12 6 8 12 10 8 12 -10
+4 16 8 12 10 6 12 6 -6 12 6 -10 12 10
+4 16 -10 12 10 -6 12 6 -6 12 -6 -10 12 -10
+4 16 -10 12 -10 -6 12 -6 6 12 -6 8 12 -10
