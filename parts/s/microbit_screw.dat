@@ -1,0 +1,16 @@
+0 ~
+0 Name: s\microbit_screw.dat
+0 Author: Daniel A. Nagy [nagydani]
+0 !LDRAW_ORG Unofficial_Subpart
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+1 16 0 10 0 3.5 0 0 0 -10 0 0 0 -3.5 4-4cylc.dat
+1 16 0 -3.5 0 3.5 0 0 0 3.5 0 0 0 -3.5 4-4con1.dat
+1 16 0 -3.5 0 1 0 0 0 1 0 0 0 1 axleho10.dat
+1 16 0 -3.5 0 1 0 0 0 1 0 0 0 1 4-4ring6.dat
+1 16 0 -3.5 0 7 0 0 0 1 0 0 0 7 4-4edge.dat
+0 BFC INVERTNEXT
+1 16 0 -3.5 0 1 0 0 0 3.5 0 0 0 1 axlecaph2.dat
+1 16 0 0 0 3.5 0 0 0 1 0 0 0 3.5 4-4disc.dat

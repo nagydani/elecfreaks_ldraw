@@ -1,0 +1,17 @@
+0 ELECFREAKS ring:bit 2 with micro:bit v2
+0 Name: ef03423microbit.dat
+0 Author: Daniel A. Nagy [nagydani]
+0 !LDRAW_ORG 
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 KEYWORDS ELECFREAKS
+
+0 BFC CERTIFY CCW
+
+1 16 0 -20 -120 1 0 0 0 1 0 0 0 1 microbitv2.dat
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 ef03423.dat
+1 80 -55 -20 -103 1 0 0 0 1 0 0 0 1 s\microbit_screw.dat
+1 80 -29 -20 -103 1 0 0 0 1 0 0 0 1 s\microbit_screw.dat
+1 80 0 -20 -103 1 0 0 0 1 0 0 0 1 s\microbit_screw.dat
+1 80 29 -20 -103 1 0 0 0 1 0 0 0 1 s\microbit_screw.dat
+1 80 55 -20 -103 1 0 0 0 1 0 0 0 1 s\microbit_screw.dat

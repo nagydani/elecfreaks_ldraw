@@ -1,0 +1,17 @@
+0 ELECFREAKS ring:bit 2 
+0 Name: ef03423.dat
+0 Author: Daniel A. Nagy [nagydani]
+0 !LDRAW_ORG Unofficial_Part
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 KEYWORDS ELECFREAKS
+
+1 80 0 -18 -103 1 0 0 0 1 0 0 0 1 s\microbit_nut.dat
+1 15 0 0 0 1 0 0 0 1 0 0 0 1 s\ef03423handle.dat
+1 15 0 0 0 -1 0 0 0 1 0 0 0 1 s\ef03423handle.dat
+1 7 0 -2 -9 0 0 66 2 0 0 0 -112 0 box3u4a.dat
+4 15 -66 0 -9 66 0 -9 66 0 -120 -66 0 -120
+4 15 66 -4 -9 -66 -4 -9 -66 -4 -120 66 -4 -120
+1 7 0 -2 -9 5 0 0 0 0 2 0 -1 0 rect2p.dat
