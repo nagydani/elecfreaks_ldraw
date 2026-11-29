@@ -8,10 +8,10 @@
 
 0 BFC CERTIFY CCW
 
-1 16 0 -20 -120 1 0 0 0 1 0 0 0 1 microbitv2.dat
+1 16 0 -20 -114.5 1 0 0 0 1 0 0 0 1 microbitv2.dat
 1 16 0 0 0 1 0 0 0 1 0 0 0 1 ef03423.dat
-1 80 -55 -20 -103 1 0 0 0 1 0 0 0 1 s\microbit_screw.dat
-1 80 -29 -20 -103 1 0 0 0 1 0 0 0 1 s\microbit_screw.dat
-1 80 0 -20 -103 1 0 0 0 1 0 0 0 1 s\microbit_screw.dat
-1 80 29 -20 -103 1 0 0 0 1 0 0 0 1 s\microbit_screw.dat
-1 80 55 -20 -103 1 0 0 0 1 0 0 0 1 s\microbit_screw.dat
+1 80 -55 -20 -97.5 1 0 0 0 1 0 0 0 1 s\microbit_screw.dat
+1 80 -29 -20 -97.5 1 0 0 0 1 0 0 0 1 s\microbit_screw.dat
+1 80 0 -20 -97.5 1 0 0 0 1 0 0 0 1 s\microbit_screw.dat
+1 80 29 -20 -97.5 1 0 0 0 1 0 0 0 1 s\microbit_screw.dat
+1 80 55 -20 -97.5 1 0 0 0 1 0 0 0 1 s\microbit_screw.dat
