@@ -1,0 +1,16 @@
+0 ~ELECFREAKS PlanetX PCB neck side
+0 Name: s\planetx_pcb_neckside.dat
+0 Author: Daniel A. Nagy [nagydani]
+0 !LDRAW_ORG Unofficial_Subpart
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+1 16 20 0 -41 10 0 0 0 4 0 0 0 10 1-4cylc.dat
+1 16 20 4 -41 10 0 0 0 -1 0 0 0 10 1-4disc.dat
+0 BFC INVERTNEXT
+1 16 20 0 -23 0 0 -8 0 4 0 8 0 0 2-4cylo.dat
+1 16 20 0 -23 0 0 -8 0 1 0 8 0 0 2-4ndis.dat
+1 16 20 4 -23 0 0 -8 0 -1 0 -8 0 0 2-4ndis.dat
+4 16 20 4 -41 -20 4 -41 -20 4 -31 20 4 -31
+4 16 12 4 -31 -12 4 -31 -12 4 -15 12 4 -15

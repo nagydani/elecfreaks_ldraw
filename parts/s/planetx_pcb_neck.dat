@@ -1,0 +1,11 @@
+0 ~ELECFREAKS PlanetX PCB neck
+0 Name: s\planetx_pcb_neck.dat
+0 Author: Daniel A. Nagy [nagydani]
+0 !LDRAW_ORG Unofficial_Subpart
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+1 16 0 2 -41 30 0 0 0 0 -2 0 -4 0 box5-4a.dat
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\planetx_pcb_neckside.dat
+1 16 0 4 0 -1 0 0 0 -1 0 0 0 1 s\planetx_pcb_neckside.dat
